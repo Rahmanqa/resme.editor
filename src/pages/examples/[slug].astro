@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AdSlot from '../../components/ads/AdSlot.astro';
+import { ROLE_EXAMPLES, type RoleExample } from '../../data/examplesData';
+
+export function getStaticPaths() {
+  return ROLE_EXAMPLES.map((example) => ({
+    params: { slug: example.slug },
+    props: { example },
+  }));
+}
+
+interface Props {
+  example: RoleExample;
+}
+
+const { example } = Astro.props;
+---
+
+<BaseLayout
+  title={`${example.role} Resume Example (ATS-Friendly) — Resme Editor`}
+  description={`Free ${example.role} resume example with professional summary, key skills, and measurable bullet points. Customize online and download as PDF or DOCX.`}
+>
+  <article class="mx-auto max-w-4xl px-4 py-10 sm:px-6 space-y-6">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 dark:text-slate-400">
+      <a href="/examples" class="hover:text-indigo-600 underline">Examples</a>
+      <span class="mx-1.5">/</span>
+      <span>{example.role}</span>
+    </nav>
+
+    <header class="space-y-3">
+      <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
+        {example.role} Resume Example
+      </h1>
+      <p class="text-base text-slate-600 dark:text-slate-300">
+        A clean, single-column ATS-friendly structure for <strong>{example.headline}</strong>.
+        Replace all sample details with your own truthful experience before applying.
+      </p>
+      <div class="flex flex-wrap gap-3 pt-1">
+        <a
+          href={`/editor?template=${example.templateId}`}
+          class="inline-flex min-h-[44px] items-center rounded-xl bg-indigo-600 px-5 text-sm font-semibold text-white hover:bg-indigo-700"
+        >
+          Use This Template in Editor
+        </a>
+        <a
+          href="/ats-checker"
+          class="inline-flex min-h-[44px] items-center rounded-xl border border-slate-300 bg-white px-5 text-sm font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+        >
+          Check My Resume Score
+        </a>
+      </div>
+    </header>
+
+    <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-5 dark:border-slate-800 dark:bg-slate-900">
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+          Professional Summary
+        </h2>
+        <p class="mt-2 text-slate-800 dark:text-slate-200">{example.summary}</p>
+      </div>
+
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+          Key Skills
+        </h2>
+        <p class="mt-2 text-slate-800 dark:text-slate-200">{example.skills.join(' • ')}</p>
+      </div>
+
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+          Sample Experience Bullet Points
+        </h2>
+        <ul class="mt-2 list-disc space-y-2 pl-5 text-slate-800 dark:text-slate-200">
+          {example.bullets.map((b) => (
+            <li>{b}</li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+          Recommended Education
+        </h2>
+        <p class="mt-2 text-slate-800 dark:text-slate-200">{example.education}</p>
+      </div>
+    </section>
+
+    <aside class="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-100">
+      <strong>Pro Tip:</strong> {example.tip}
+    </aside>
+
+    <div class="pt-4">
+      <AdSlot slotId={`example-${example.slug}`} minHeight="90px" />
+    </div>
+  </article>
+</BaseLayout>
