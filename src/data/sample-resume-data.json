@@ -1,0 +1,54 @@
+{
+  "basics": {
+    "fullName": "Alex Morgan",
+    "headline": "QA Engineer",
+    "email": "alex@example.com",
+    "phone": "+91 90000 00000",
+    "city": "Mumbai",
+    "country": "India",
+    "linkedin": "linkedin.com/in/alex-morgan",
+    "portfolio": ""
+  },
+  "summary": "QA professional with experience in functional, regression and API testing. Skilled in test case design, defect tracking and SQL validation.",
+  "skills": [
+    "Manual Testing",
+    "Functional Testing",
+    "Regression Testing",
+    "API Testing",
+    "SQL",
+    "JIRA",
+    "Postman"
+  ],
+  "experience": [
+    {
+      "jobTitle": "QA Engineer",
+      "company": "Example Company",
+      "city": "Mumbai",
+      "startDate": "2023-01",
+      "endDate": "",
+      "current": true,
+      "bullets": [
+        "Designed and executed test cases for web applications.",
+        "Reported and tracked defects with clear reproduction steps."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science",
+      "institution": "Example College",
+      "city": "Mumbai",
+      "startDate": "2019",
+      "endDate": "2022",
+      "details": ""
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Professional"
+    }
+  ]
+}

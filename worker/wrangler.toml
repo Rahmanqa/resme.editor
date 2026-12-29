@@ -1,0 +1,11 @@
+name = "resme-ai-proxy"
+main = "ai-proxy.ts"
+compatibility_date = "2026-01-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+AI_PROVIDER = "cloudflare"
+# Set ALLOWED_ORIGIN = "https://resmeeditor.com" in production
+ALLOWED_ORIGIN = "*"

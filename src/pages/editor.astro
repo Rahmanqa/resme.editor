@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ResumeEditor } from '../components/editor/ResumeEditor';
+import AdSlot from '../components/ads/AdSlot.astro';
+---
+
+<BaseLayout
+  title="Resume Editor — Resme Editor"
+  description="Edit your ATS-friendly resume with live preview, auto-save, JSON export/import, and instant PDF download."
+>
+  <ResumeEditor client:load />
+  <div class="mt-10 pb-6">
+    <AdSlot slotId="editor-below" minHeight="90px" />
+  </div>
+</BaseLayout>

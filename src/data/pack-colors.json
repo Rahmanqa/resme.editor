@@ -1,0 +1,202 @@
+{
+  "01-classic-black": {
+    "accent": "#111111",
+    "secondary": "#555555"
+  },
+  "02-navy-professional": {
+    "accent": "#173b67",
+    "secondary": "#46627f"
+  },
+  "03-corporate-grey": {
+    "accent": "#282c34",
+    "secondary": "#626a73"
+  },
+  "04-executive-blue": {
+    "accent": "#12345a",
+    "secondary": "#426b91"
+  },
+  "05-elegant-beige": {
+    "accent": "#66533b",
+    "secondary": "#927d61"
+  },
+  "06-modern-teal": {
+    "accent": "#176b70",
+    "secondary": "#3b8e91"
+  },
+  "07-modern-purple": {
+    "accent": "#512b81",
+    "secondary": "#815ac0"
+  },
+  "08-modern-green": {
+    "accent": "#205c45",
+    "secondary": "#4d9473"
+  },
+  "09-burgundy": {
+    "accent": "#762d43",
+    "secondary": "#b45c70"
+  },
+  "10-slate-blue": {
+    "accent": "#334155",
+    "secondary": "#64748b"
+  },
+  "11-student-basic": {
+    "accent": "#225b96",
+    "secondary": "#5b86b4"
+  },
+  "12-graduate-green": {
+    "accent": "#286447",
+    "secondary": "#5c9474"
+  },
+  "13-internship-orange": {
+    "accent": "#b94f24",
+    "secondary": "#e58a4d"
+  },
+  "14-academic": {
+    "accent": "#173b67",
+    "secondary": "#46627f"
+  },
+  "15-entry-level": {
+    "accent": "#2266a8",
+    "secondary": "#72aee6"
+  },
+  "16-executive-gold": {
+    "accent": "#242424",
+    "secondary": "#a9873d"
+  },
+  "17-senior-manager": {
+    "accent": "#1d3557",
+    "secondary": "#68788b"
+  },
+  "18-ceo-classic": {
+    "accent": "#282c34",
+    "secondary": "#626a73"
+  },
+  "19-project-manager": {
+    "accent": "#225b96",
+    "secondary": "#5b86b4"
+  },
+  "20-operations": {
+    "accent": "#205c45",
+    "secondary": "#4d9473"
+  },
+  "21-developer": {
+    "accent": "#205c45",
+    "secondary": "#4d9473"
+  },
+  "22-qa-engineer": {
+    "accent": "#173b67",
+    "secondary": "#2b8b8b"
+  },
+  "23-data-analyst": {
+    "accent": "#245b91",
+    "secondary": "#718096"
+  },
+  "24-cybersecurity": {
+    "accent": "#152b45",
+    "secondary": "#3f8768"
+  },
+  "25-it-support": {
+    "accent": "#4b5563",
+    "secondary": "#3478b9"
+  },
+  "26-graphic-designer": {
+    "accent": "#b94f50",
+    "secondary": "#e58a80"
+  },
+  "27-ui-ux-designer": {
+    "accent": "#59378b",
+    "secondary": "#8d70b8"
+  },
+  "28-content-writer": {
+    "accent": "#71543d",
+    "secondary": "#a88a6d"
+  },
+  "29-video-editor": {
+    "accent": "#202020",
+    "secondary": "#d8752b"
+  },
+  "30-photographer": {
+    "accent": "#343a40",
+    "secondary": "#737b84"
+  },
+  "31-banking": {
+    "accent": "#173b67",
+    "secondary": "#46627f"
+  },
+  "32-accountant": {
+    "accent": "#286447",
+    "secondary": "#5c9474"
+  },
+  "33-financial-analyst": {
+    "accent": "#245b91",
+    "secondary": "#718096"
+  },
+  "34-auditor": {
+    "accent": "#282c34",
+    "secondary": "#626a73"
+  },
+  "35-business-analyst": {
+    "accent": "#176b70",
+    "secondary": "#3b8e91"
+  },
+  "36-sales-executive": {
+    "accent": "#225b96",
+    "secondary": "#5b86b4"
+  },
+  "37-digital-marketing": {
+    "accent": "#b94f24",
+    "secondary": "#252525"
+  },
+  "38-hr-professional": {
+    "accent": "#762d43",
+    "secondary": "#b45c70"
+  },
+  "39-recruiter": {
+    "accent": "#286447",
+    "secondary": "#5c9474"
+  },
+  "40-customer-support": {
+    "accent": "#176b70",
+    "secondary": "#3b8e91"
+  },
+  "41-healthcare": {
+    "accent": "#225b96",
+    "secondary": "#5b86b4"
+  },
+  "42-teacher": {
+    "accent": "#286447",
+    "secondary": "#5c9474"
+  },
+  "43-civil-engineer": {
+    "accent": "#4b5563",
+    "secondary": "#3478b9"
+  },
+  "44-mechanical-engineer": {
+    "accent": "#173b67",
+    "secondary": "#46627f"
+  },
+  "45-pharmacist": {
+    "accent": "#286447",
+    "secondary": "#5c9474"
+  },
+  "46-career-change": {
+    "accent": "#225b96",
+    "secondary": "#5b86b4"
+  },
+  "47-freelancer": {
+    "accent": "#4b5563",
+    "secondary": "#7b8794"
+  },
+  "48-remote-work": {
+    "accent": "#176b70",
+    "secondary": "#3b8e91"
+  },
+  "49-international": {
+    "accent": "#173b67",
+    "secondary": "#46627f"
+  },
+  "50-return-to-work": {
+    "accent": "#66533b",
+    "secondary": "#173b67"
+  }
+}

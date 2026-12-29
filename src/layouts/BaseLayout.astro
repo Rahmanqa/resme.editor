@@ -1,0 +1,125 @@
+---
+import '../styles/global.css';
+import ConsentBanner from '../components/ads/ConsentBanner.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Resme Editor — Free ATS Resume Builder',
+  description = 'Build Your Resume. Shape Your Future. Create an ATS-friendly resume in under 10 minutes — free, no login, no watermark.',
+} = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://resmeeditor.com').toString();
+const adsenseClient = import.meta.env.PUBLIC_ADSENSE_CLIENT;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <title>{title}</title>
+    {adsenseClient && (
+      <script
+        async
+        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+        crossorigin="anonymous"
+      />
+    )}
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('resme_theme_v1');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-3 py-2.5 sm:px-6 sm:py-3">
+        <a
+          href="/"
+          class="flex items-center gap-2 text-base font-bold tracking-tight text-slate-900 sm:text-lg dark:text-white"
+        >
+          <span class="inline-block h-2.5 w-2.5 rounded-full bg-indigo-600 dark:bg-indigo-400"></span>
+          <span>resme.editor</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex flex-wrap items-center gap-1 sm:gap-3">
+          <a
+            href="/templates"
+            class="inline-flex min-h-[44px] items-center rounded-lg px-2.5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-100 sm:px-3 sm:text-sm dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            Templates
+          </a>
+          <a
+            href="/editor"
+            class="inline-flex min-h-[44px] items-center rounded-lg px-2.5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-100 sm:px-3 sm:text-sm dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            Editor
+          </a>
+          <a
+            href="/ats-checker"
+            class="inline-flex min-h-[44px] items-center rounded-lg px-2.5 py-2 text-xs font-medium text-slate-700 hover:bg-slate-100 sm:px-3 sm:text-sm dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            ATS Checker
+          </a>
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-slate-200 bg-white px-2.5 text-xs font-medium text-slate-700 hover:bg-slate-100 sm:px-3 sm:text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <span class="dark:hidden">Dark</span>
+            <span class="hidden dark:inline">Light</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white py-8 text-center text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 space-y-3">
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+          <a href="/templates" class="hover:text-indigo-600 dark:hover:text-indigo-400">Templates</a>
+          <a href="/editor" class="hover:text-indigo-600 dark:hover:text-indigo-400">Editor</a>
+          <a href="/ats-checker" class="hover:text-indigo-600 dark:hover:text-indigo-400">ATS Checker</a>
+          <a href="/about" class="hover:text-indigo-600 dark:hover:text-indigo-400">About</a>
+          <a href="/contact" class="hover:text-indigo-600 dark:hover:text-indigo-400">Contact</a>
+          <a href="/privacy" class="hover:text-indigo-600 dark:hover:text-indigo-400">Privacy Policy</a>
+          <a href="/terms" class="hover:text-indigo-600 dark:hover:text-indigo-400">Terms</a>
+        </nav>
+        <p class="text-xs">
+          <strong>resme.editor</strong> — Build Your Resume. Shape Your Future. Free, no login, no watermark.
+        </p>
+      </div>
+    </footer>
+
+    <ConsentBanner />
+
+    <script is:inline>
+      document.getElementById('theme-toggle')?.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('resme_theme_v1', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      });
+    </script>
+  </body>
+</html>

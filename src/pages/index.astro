@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AdSlot from '../components/ads/AdSlot.astro';
+---
+
+<BaseLayout
+  title="Resme Editor — Free ATS-Friendly Resume Builder"
+  description="Build Your Resume. Shape Your Future. Create an ATS-friendly resume in under 10 minutes — free, no login, no watermark."
+>
+  <section class="mx-auto max-w-5xl px-4 py-14 text-center sm:px-6 sm:py-20">
+    <p class="inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+      Free • No Login • No Watermark
+    </p>
+    <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
+      Build Your Resume.<br />Shape Your Future.
+    </h1>
+    <p class="mx-auto mt-4 max-w-2xl text-base text-slate-600 sm:text-lg dark:text-slate-300">
+      Create a clean, single-column, ATS-friendly resume in under 10 minutes. Saved only in your
+      browser, with real selectable-text PDF export.
+    </p>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+      <a
+        href="/editor"
+        class="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-indigo-600 px-6 py-3 text-base font-semibold text-white shadow-sm hover:bg-indigo-700 focus-visible:outline-indigo-600"
+      >
+        Create My Resume
+      </a>
+      <a
+        href="/templates"
+        class="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-slate-300 bg-white px-6 py-3 text-base font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
+      >
+        Browse 50 Templates
+      </a>
+    </div>
+
+    <div class="mt-14 grid gap-6 text-left sm:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Step 1</p>
+        <h2 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">Pick an ATS Template</h2>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Switch anytime between all 50 ATS-friendly templates across 10 categories without losing your data.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Step 2</p>
+        <h2 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">Fill &amp; Reorder Sections</h2>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Auto-saved locally with Undo, JSON backup, A4/Letter sizing, and 5 ATS-safe fonts.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Step 3</p>
+        <h2 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">Download Real PDF</h2>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Export selectable text in verified reading order—never a blurry screenshot.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10">
+      <AdSlot slotId="home-bottom" minHeight="90px" />
+    </div>
+  </section>
+</BaseLayout>

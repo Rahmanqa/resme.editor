@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { AtsCheckerApp } from '../components/ats/AtsCheckerApp';
+import AdSlot from '../components/ads/AdSlot.astro';
+---
+
+<BaseLayout
+  title="Free ATS Resume Checker — Resme Editor"
+  description="Check your resume against a job description for free. Instant rule-based ATS readiness estimate, keyword match, weak verb detection, and concrete fixes."
+>
+  <section class="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+    <div class="mb-8 max-w-2xl">
+      <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
+        Free ATS Readiness Checker
+      </h1>
+      <p class="mt-2 text-base text-slate-600 dark:text-slate-300">
+        Analyze your resume for missing sections, weak action verbs, measurable results, and job
+        description keyword match. Runs 100% in your browser.
+      </p>
+    </div>
+
+    <AtsCheckerApp client:load />
+
+    <div class="mt-10">
+      <AdSlot slotId="ats-bottom" minHeight="90px" />
+    </div>
+  </section>
+</BaseLayout>

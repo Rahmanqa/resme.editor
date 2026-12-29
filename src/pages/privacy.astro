@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy — Resme Editor"
+  description="Privacy Policy for Resme Editor explaining browser-only resume storage, advertising cookies, and optional AI processing."
+>
+  <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6 space-y-6">
+    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
+      Privacy Policy
+    </h1>
+    <p class="text-sm text-slate-500 dark:text-slate-400">Last updated: December 2026</p>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white">1. Resume Data Storage</h2>
+      <p class="text-slate-700 dark:text-slate-300">
+        Resme Editor does not require an account and does not maintain a database of user resumes.
+        All resume details you type are stored exclusively inside your browser&rsquo;s{' '}
+        <code>localStorage</code>. PDF generation, DOCX generation, and the rule-based ATS Checker
+        run locally in your browser.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white">2. Advertising &amp; Cookies</h2>
+      <p class="text-slate-700 dark:text-slate-300">
+        To keep Resme Editor free, we may display third-party advertisements (such as Google
+        AdSense). Third-party vendors, including Google, use cookies to serve ads based on a
+        user&rsquo;s prior visits to this website or other websites. You can manage your consent
+        choice via our cookie banner, or opt out of personalized advertising through{' '}
+        <a
+          href="https://www.google.com/settings/ads"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-semibold text-indigo-600 underline dark:text-indigo-400"
+        >
+          Google Ad Settings
+        </a>.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white">3. Optional AI Processing</h2>
+      <p class="text-slate-700 dark:text-slate-300">
+        When you choose to use the AI Summary or Skill Suggestions feature, we ask for your consent
+        first. Before sending any request, we automatically strip your full name, email address,
+        phone number, city/location, and profile links (LinkedIn, GitHub, website). Your resume
+        editor works fully without using AI features.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white">4. Contact</h2>
+      <p class="text-slate-700 dark:text-slate-300">
+        For privacy questions, email us at{' '}
+        <a
+          href="mailto:support@resmeeditor.com"
+          class="font-semibold text-indigo-600 underline dark:text-indigo-400"
+        >
+          support@resmeeditor.com
+        </a>.
+      </p>
+    </section>
+  </article>
+</BaseLayout>
